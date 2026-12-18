@@ -69,6 +69,11 @@ Built with React, Supabase and Recharts.
 ## 🤝 Connect With Me
 
 - 💻 GitHub: [@anuragsharma-aiml](https://github.com/anuragsharma-aiml)
+- 💼 LinkedIn: [Anurag Sharma](https://www.linkedin.com/in/anurag-sharma-3135912b3/)
+
+---
+
+⭐ Feel free to connect with me!
 
 ---
 
